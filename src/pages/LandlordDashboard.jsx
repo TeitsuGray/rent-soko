@@ -1,0 +1,1 @@
+export default function TenantDashboard(){ return <h2>Tenant Dashboard (placeholder)</h2>; }

@@ -1,0 +1,8 @@
+
+/* Optional global base styles */
+body {
+  background-color: #f9fafb; /* Tailwind's bg-gray-50 */
+  color: #111827;            /* Tailwind's text-gray-900 */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
